@@ -45,7 +45,7 @@ conflicting medications). 5. 5. Technology Stack & Infrastructure
 
 To ensure a scalable, maintainable, and enterprise-grade architecture,
 the platform will adopt a modern, layered microservices-based technology
-stack as outlined below:
+stack as outlined below :
 
 Frontend (UI Layer) Framework: Angular 18 (Standalone Components
 Architecture) Architecture Approach: Component-based, modular design
